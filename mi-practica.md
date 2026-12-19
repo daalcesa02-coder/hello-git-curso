@@ -1,1 +1,1 @@
-# Mi practica - version FINAL RESUELTA cat mi-practica.md
+# Mi practica - version FINAL RESUELTA
